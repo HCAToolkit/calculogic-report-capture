@@ -2,7 +2,7 @@
 
 `@calculogic/report-capture` runs a command, streams its output to the terminal, and saves the combined stdout/stderr to a timestamped report file. With `--json`, it also prints one line of JSON metadata about the capture. It works with any command and has no dependencies beyond Node.js.
 
-This repository is the authoritative source for the tool. It was extracted from `calculogic-validator/tools/report-capture` in [`HCAToolkit/Calculogic_React_App`](https://github.com/HCAToolkit/Calculogic_React_App), keeping its commit history, because it has no dependency on the Validator and serves more than one consumer. The extraction and consumer migration were tracked in [Calculogic_React_App#713](https://github.com/HCAToolkit/Calculogic_React_App/issues/713), now complete.
+This repository is the authoritative source for the tool. It was extracted from `calculogic-validator/tools/report-capture` in [`HCAToolkit/Calculogic_React_App`](https://github.com/HCAToolkit/Calculogic_React_App), keeping its commit history, as a future-proofing step: the tool has no dependency on the Validator, so a repository of its own prepares it for other tools that could later need it and keeps the Validator repository cleaner. The extraction and consumer migration were tracked in [Calculogic_React_App#713](https://github.com/HCAToolkit/Calculogic_React_App/issues/713), now complete.
 
 ## Current status
 
